@@ -12,5 +12,5 @@ dist/
 mlruns/
 mlartifacts/
 mlflow.db
-monitoring/
+/monitoring/
 *.log
