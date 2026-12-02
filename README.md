@@ -36,6 +36,13 @@ and production MLOps (MLflow, DVC, FastAPI, Streamlit, Docker, monitoring, and a
 | T4 Retraining strategy & rollback | [`src/attrition/retrain.py`](src/attrition/retrain.py), [`docs/Monitoring_and_Retraining.md`](docs/Monitoring_and_Retraining.md) |
 | MLOps Report | [`reports/MLOps_Report.md`](reports/MLOps_Report.md) |
 
+### Milestone 5: Final Documentation & Presentation
+| Task | Deliverable |
+|---|---|
+| T1 Final project report & business impact | [`reports/Final_Project_Report.md`](reports/Final_Project_Report.md), [`src/attrition/business_case.py`](src/attrition/business_case.py) |
+| T2 Stakeholder presentation & live demo | [`presentation/Employee_Attrition_Final_Presentation.pptx`](presentation/Employee_Attrition_Final_Presentation.pptx), [`scripts/build_presentation.py`](scripts/build_presentation.py), [`docs/Live_Demo_Walkthrough.md`](docs/Live_Demo_Walkthrough.md) |
+| T3 Future improvements roadmap | Included in [`reports/Final_Project_Report.md`](reports/Final_Project_Report.md) & Slide 12 of the presentation |
+
 ## Quickstart (Milestone 4 Stack)
 
 ### Local (Python 3.10+)
