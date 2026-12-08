@@ -1,0 +1,29 @@
+
+import mlflow
+from mlflow.entities import SpanType
+
+# Connect to your MLflow server
+mlflow.set_tracking_uri("http://localhost:5000")
+
+# Create a traced function
+@mlflow.trace
+def predict_employee(tenure_years, performance_rating, monthly_salary):
+    # Example prediction logic
+    risk_score = (
+        0.5 * (1 / (tenure_years + 1))
+        + 0.3 * (5 - performance_rating) / 5
+        + 0.2 * (1 / (monthly_salary / 1000))
+    )
+
+    return {
+        "risk_score": round(risk_score, 3)
+    }
+
+# Execute the function
+result = predict_employee(
+    tenure_years=2,
+    performance_rating=4,
+    monthly_salary=5000
+)
+
+print(result)
