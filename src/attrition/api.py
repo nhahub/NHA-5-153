@@ -288,7 +288,16 @@ def create_app(service: ModelService | None = None) -> FastAPI:
         if not config.LATEST_REPORT.exists():
             raise HTTPException(status_code=404, detail="No monitoring report yet. Run `python -m attrition.monitoring.monitor`.")
         return json.loads(config.LATEST_REPORT.read_text(encoding="utf-8"))
-
+        
+    @app.get("/", tags=["ops"])
+    def home():
+     return {
+        "message": "Employee Attrition Prediction API",
+        "status": "running",
+        "documentation": "/docs",
+        "health": "/health"
+    }
+        
     return app
 
 
