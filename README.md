@@ -72,7 +72,8 @@ flowchart LR
 |---|---|
 | T1 Final project report & business impact | [`reports/Final_Project_Report.md`](reports/Final_Project_Report.md), [`src/attrition/business_case.py`](src/attrition/business_case.py) |
 | T2 Stakeholder presentation & live demo | [`presentation/Employee_Attrition_Final_Presentation.pptx`](presentation/Employee_Attrition_Final_Presentation.pptx), [`scripts/build_presentation.py`](scripts/build_presentation.py), [`docs/Live_Demo_Walkthrough.md`](docs/Live_Demo_Walkthrough.md) |
-| T3 Future improvements roadmap | Section 6 of [`reports/Final_Project_Report.md`](reports/Final_Project_Report.md) & Slide 12 of the presentation |
+| T3 Future improvements roadmap | Section 6 of [`reports/Final_Project_Report.md`](reports/Final_Project_Report.md) & Slide 12 of the presentation 
+| Infograph |(DEPI Infographic – 16 9 (1))
 
 ---
 
